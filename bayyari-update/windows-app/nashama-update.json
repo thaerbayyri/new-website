@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/thaerbayyri/new-website/releases/download/app-updates-v1/NashamaTV-windows-1.4.0.exe",
-  "notes": "Nashama TV Windows Update v1.4.0:\n- Rebuilt on Tauri 2 (Rust) + native libmpv with D3D11 hardware decoding for smoother Live TV, Movies, and Series playback.\n- Native support for MKV, HEVC, AC3/EAC3/DTS, and range-less VOD seeking without local proxy overhead.\n- New Player settings popover with full audio track switching, embedded subtitle selection, hardware decode toggle, 130% volume boost, and live stream stats overlay (press I).\n- Improved dark glassmorphic design system with custom confirmation dialogs, toast notifications, and keyboard accessibility.\n- Built-in auto-updater verified against GitHub Releases."
+  "version": "1.4.1",
+  "url": "https://github.com/thaerbayyri/new-website/releases/download/app-updates-v1/NashamaTV-windows-1.4.1.exe",
+  "notes": "Nashama TV Windows Update v1.4.1:\n- Seamless in-place upgrade from legacy Electron builds (v1.3.4 and earlier): installer now automatically removes the old installation instead of creating a duplicate app.\n- Automatically relaunches Nashama TV after silent in-app updates.\n- Powered by Tauri 2 (Rust) + native libmpv with D3D11 hardware decoding, audio/subtitle track picker, and stream diagnostics."
 }
