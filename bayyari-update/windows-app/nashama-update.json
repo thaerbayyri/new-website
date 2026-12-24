@@ -1,5 +1,5 @@
 {
-  "version": "1.4.2",
-  "url": "https://github.com/thaerbayyri/new-website/releases/download/app-updates-v1/NashamaTV-windows-1.4.2.exe",
-  "notes": "Nashama TV Windows Update v1.4.2:\n- Fixed embedded Nashama TV app icon on the executable, window title bar, and Windows taskbar.\n- Always creates/updates the Nashama TV Desktop shortcut during installation and silent updates, and refreshes the Windows icon cache automatically.\n- Includes seamless legacy Electron replacement and automatic relaunch after silent updates."
+  "version": "1.4.3",
+  "url": "https://github.com/thaerbayyri/new-website/releases/download/app-updates-v1/NashamaTV-windows-1.4.3.exe",
+  "notes": "Nashama TV Windows Update v1.4.3:\n- Fixed playback freeze (Not Responding) by moving Win32 video host management to the main UI thread and offloading libmpv commands.\n- Fixed video visibility behind transparent WebView2 controls using a synced borderless Win32 underlay surface.\n- Fixed auto-next and manual Next/Previous episode playback (EOF detection with keep-open=yes and serialized mpv_load/mpv_stop lifecycle).\n- Added full automated test coverage (59 tests across Rust, Vitest, and Node)."
 }
