@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
-  "url": "https://github.com/thaerbayyri/new-website/releases/download/app-updates-v1/NashamaTV-windows-1.4.1.exe",
-  "notes": "Nashama TV Windows Update v1.4.1:\n- Seamless in-place upgrade from legacy Electron builds (v1.3.4 and earlier): installer now automatically removes the old installation instead of creating a duplicate app.\n- Automatically relaunches Nashama TV after silent in-app updates.\n- Powered by Tauri 2 (Rust) + native libmpv with D3D11 hardware decoding, audio/subtitle track picker, and stream diagnostics."
+  "version": "1.4.2",
+  "url": "https://github.com/thaerbayyri/new-website/releases/download/app-updates-v1/NashamaTV-windows-1.4.2.exe",
+  "notes": "Nashama TV Windows Update v1.4.2:\n- Fixed embedded Nashama TV app icon on the executable, window title bar, and Windows taskbar.\n- Always creates/updates the Nashama TV Desktop shortcut during installation and silent updates, and refreshes the Windows icon cache automatically.\n- Includes seamless legacy Electron replacement and automatic relaunch after silent updates."
 }
