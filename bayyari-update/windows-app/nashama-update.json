@@ -1,5 +1,5 @@
 {
-  "version": "1.3.3",
-  "url": "https://github.com/thaerbayyri/new-website/releases/download/app-updates-v1/NashamaTV-windows-1.3.3.exe",
-  "notes": "Nashama TV Windows Update v1.3.3:\n- Much faster seeking: the +10s / -10s buttons and the progress slider no longer take a long time on servers that do not support jumping.\n- Quickly pressing +10s / -10s now combines into a single jump, and the progress slider jumps once when you let go.\n- A loading indicator now shows while a jump is in progress.\n- Fixed an error that could happen when an update download stalled.\n- Fixed possible duplicate entries in watch history."
+  "version": "1.3.4",
+  "url": "https://github.com/thaerbayyri/new-website/releases/download/app-updates-v1/NashamaTV-windows-1.3.4.exe",
+  "notes": "Nashama TV Windows Update v1.3.4:\n- Faster startup: the app opens immediately from cached data instead of waiting on a remote login call.\n- Faster, more reliable list downloads: catalog JSON streams directly through the local proxy with split timeouts (no 20s cutoff restarts or double JSON parsing).\n- Start watching sooner: Live TV syncs first with a Continue to Live TV option while Movies and Series finish in the background.\n- Per-catalog sync tracking, failure backoff, payload validation, and a configurable background refresh interval in Settings.\n- Improved Home, Favorites, Live TV, Movies, Series, and Search speed with reduced database indexes and incremental list rendering.\n- Fixed broken /logo.png paths, removed render-blocking remote font loading, and made update notifications non-disruptive."
 }
